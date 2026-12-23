@@ -1,18 +1,25 @@
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
+    font-family: "Rubik", sans-serif;
+
     display: flex;
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-    background: #0A0C09;
+    background: linear-gradient(140deg, #020617 8%, #1e1b4b 50%, #7c3aed 92%);
 }
-.mainbox{
+
+.mainbox {
     /* background-color: #8CB31D; */
-    background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    /* background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%); */
+    /* Edit this gradient: https://www.css-gradient.com/?colors=f44698,f776ea&from=css */
+    background: #f44698;
+    background: linear-gradient(315deg, #f44698 0%, #f776ea 100%);
     padding: 1rem;
     border-radius: 6px;
     display: flex;
@@ -21,23 +28,27 @@ body{
     flex-direction: column;
     width: 50vh;
     /* height: 50vh; */
-    
-    
+
+
 }
-.mainbox input{
-    padding:0.6rem;
+
+.mainbox input {
+    padding: 0.6rem;
     margin: 0.5rem 0 2rem 0;
     font-size: 1.25rem;
     outline: none;
     border: none;
     border-radius: 3px;
     width: 100%;
-    background-color: lightpink;
+    background-color: white;
 }
-.mainbox button,option{
+
+.mainbox button,
+option {
     width: 100%;
 }
-.tofrom{
+
+.tofrom {
     width: 100%;
     margin: 0 0 1rem 0;
     display: flex;
@@ -46,22 +57,26 @@ body{
     gap: 2rem;
 
 }
-.tofrom img{
+
+.tofrom img {
     width: 2.5rem;
 }
-.to{
+
+.to {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: .5rem;
 }
-.from{
+
+.from {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: .5rem;
 }
-#btn{
+
+#btn {
     margin: 1rem 0 1rem 0;
     padding: .75rem;
     font-size: 1rem;
@@ -73,6 +88,14 @@ body{
     border-radius: 4px;
     color: white;
 }
-.msg{
+
+.msg {
     /* color: white; */
+    border: solid black 1px;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    border-radius: 6px;
+    background-color: white;
+    font-weight: 400;
 }
